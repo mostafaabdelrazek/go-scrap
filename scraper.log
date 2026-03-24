@@ -1,0 +1,226 @@
+2026/03/24 11:37:53 [OK] url=https://www.jumia.com.eg/lc-waikiki-plain-oversize-womens-shirt-tunic-130252562.html duration=670.805798ms
+{
+  "name": "Plain Oversize Women's Shirt Tunic",
+  "description": "  Color: Bright Green Fabric Details: Main Fabric: 100% Cotton Collar: Shirt Collar Fit: Loose Length: Standard Sleeve Length: Long Sleeve Thickness: Medium Thickness  ",
+  "brand_identity": "LC Waikiki",
+  "price": 679,
+  "has_discount": false,
+  "currency": "EGP",
+  "images": [
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/1.jpg?2991",
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/2.jpg?2991",
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/3.jpg?2991",
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/4.jpg?2991"
+  ],
+  "videos": [],
+  "variants": [],
+  "images_count": 4,
+  "videos_count": 0,
+  "variants_count": 0,
+  "source_url": "https://www.jumia.com.eg/lc-waikiki-plain-oversize-womens-shirt-tunic-130252562.html",
+  "platform": "generic"
+}
+2026/03/24 11:38:16 [OK] url=https://www.jumia.com.eg/lc-waikiki-plain-oversize-womens-shirt-tunic-130252562.html duration=581.273388ms
+{
+  "name": "Plain Oversize Women's Shirt Tunic",
+  "description": "  Color: Bright Green Fabric Details: Main Fabric: 100% Cotton Collar: Shirt Collar Fit: Loose Length: Standard Sleeve Length: Long Sleeve Thickness: Medium Thickness  ",
+  "brand_identity": "LC Waikiki",
+  "price": 679,
+  "has_discount": false,
+  "currency": "EGP",
+  "images": [
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/1.jpg?2991",
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/2.jpg?2991",
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/3.jpg?2991",
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/4.jpg?2991"
+  ],
+  "videos": [],
+  "variants": [],
+  "images_count": 4,
+  "videos_count": 0,
+  "variants_count": 0,
+  "source_url": "https://www.jumia.com.eg/lc-waikiki-plain-oversize-womens-shirt-tunic-130252562.html",
+  "platform": "generic"
+}
+2026/03/24 11:40:01 [OK] url=https://www.jumia.com.eg/lc-waikiki-plain-oversize-womens-shirt-tunic-130252562.html duration=657.547422ms
+{
+  "name": "Plain Oversize Women's Shirt Tunic",
+  "description": "  Color: Bright Green Fabric Details: Main Fabric: 100% Cotton Collar: Shirt Collar Fit: Loose Length: Standard Sleeve Length: Long Sleeve Thickness: Medium Thickness  ",
+  "brand_identity": "LC Waikiki",
+  "price": 679,
+  "has_discount": false,
+  "currency": "EGP",
+  "images": [
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/1.jpg?2991",
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/2.jpg?2991",
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/3.jpg?2991",
+    "https://eg.jumia.is/unsafe/fit-in/680x680/filters:fill(white)/product/26/5252031/4.jpg?2991"
+  ],
+  "videos": [],
+  "variants": [],
+  "images_count": 4,
+  "videos_count": 0,
+  "variants_count": 0,
+  "source_url": "https://www.jumia.com.eg/lc-waikiki-plain-oversize-womens-shirt-tunic-130252562.html",
+  "platform": "generic"
+}
+2026/03/24 11:40:21 [ERROR] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR\?ref_\=ast_sto_dp\ duration=277.465444ms error=server returned 400
+2026/03/24 11:40:29 [ERROR] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR\?ref_\=ast_sto_dp\ duration=124.504188ms error=server returned 400
+2026/03/24 11:41:03 [OK] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR duration=1.641853383s
+{
+  "name": "Name It Boy'S Jens T-Shirt Rifle Green, 134/140",
+  "description": "T-shirt for boys from the Danish brand NAME IT.",
+  "price": 762,
+  "has_discount": false,
+  "currency": "EGP",
+  "images": [
+    "https://m.media-amazon.com/images/I/414ySnRzChL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/31Q5GYjpFbL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/315yxWSqyCL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/51GpoMc+U9L._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/61bUysXjSSL._AC_SY445_SX342_QL70_ML2_.jpg"
+  ],
+  "videos": [],
+  "variants": [],
+  "images_count": 5,
+  "videos_count": 0,
+  "variants_count": 0,
+  "source_url": "https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR",
+  "platform": "generic"
+}
+2026/03/24 11:41:11 [OK] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR duration=1.542785607s
+{
+  "name": "Name It Boy'S Jens T-Shirt Rifle Green, 134/140",
+  "description": "T-shirt for boys from the Danish brand NAME IT.",
+  "price": 762,
+  "has_discount": false,
+  "currency": "EGP",
+  "images": [
+    "https://m.media-amazon.com/images/I/414ySnRzChL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/31Q5GYjpFbL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/315yxWSqyCL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/51GpoMc+U9L._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/61bUysXjSSL._AC_SY445_SX342_QL70_ML2_.jpg"
+  ],
+  "videos": [],
+  "variants": [],
+  "images_count": 5,
+  "videos_count": 0,
+  "variants_count": 0,
+  "source_url": "https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR",
+  "platform": "generic"
+}
+2026/03/24 11:41:32 [OK] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR duration=1.517690295s
+{
+  "name": "Name It Boy'S Jens T-Shirt Rifle Green, 134/140",
+  "description": "T-shirt for boys from the Danish brand NAME IT.",
+  "price": 762,
+  "has_discount": false,
+  "currency": "EGP",
+  "images": [
+    "https://m.media-amazon.com/images/I/414ySnRzChL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/31Q5GYjpFbL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/315yxWSqyCL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/51GpoMc+U9L._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/61bUysXjSSL._AC_SY445_SX342_QL70_ML2_.jpg"
+  ],
+  "videos": [],
+  "variants": [],
+  "images_count": 5,
+  "videos_count": 0,
+  "variants_count": 0,
+  "source_url": "https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR",
+  "platform": "generic"
+}
+2026/03/24 11:41:40 [ERROR] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR\?ref_\=ast_sto_dp\ duration=137.519939ms error=server returned 400
+2026/03/24 11:41:47 [OK] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR duration=1.465097643s
+{
+  "name": "Name It Boy'S Jens T-Shirt Rifle Green, 134/140",
+  "description": "T-shirt for boys from the Danish brand NAME IT.",
+  "price": 762,
+  "has_discount": false,
+  "currency": "EGP",
+  "images": [
+    "https://m.media-amazon.com/images/I/414ySnRzChL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/31Q5GYjpFbL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/315yxWSqyCL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/51GpoMc+U9L._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/61bUysXjSSL._AC_SY445_SX342_QL70_ML2_.jpg"
+  ],
+  "videos": [],
+  "variants": [],
+  "images_count": 5,
+  "videos_count": 0,
+  "variants_count": 0,
+  "source_url": "https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR",
+  "platform": "generic"
+}
+2026/03/24 11:51:35 [OK] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR?ref_=ast_sto_dp&th=1&psc=1 duration=1.818511564s
+{
+  "name": "Name It Boy'S Jens T-Shirt Rifle Green, 134/140",
+  "description": "T-shirt for boys from the Danish brand NAME IT.",
+  "price": 762,
+  "has_discount": false,
+  "currency": "EGP",
+  "images": [
+    "https://m.media-amazon.com/images/I/414ySnRzChL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/31Q5GYjpFbL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/315yxWSqyCL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/51GpoMc+U9L._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/61bUysXjSSL._AC_SY445_SX342_QL70_ML2_.jpg"
+  ],
+  "videos": [],
+  "variants": [],
+  "images_count": 5,
+  "videos_count": 0,
+  "variants_count": 0,
+  "source_url": "https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR?ref_=ast_sto_dp\u0026th=1\u0026psc=1",
+  "platform": "generic"
+}
+2026/03/24 11:51:58 [ERROR] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR\?ref_\=ast_sto_dp\ duration=188.6218ms error=server returned 400
+2026/03/24 11:52:03 [ERROR] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR\?ref_\=ast_sto_dp\ duration=153.631155ms error=server returned 400
+2026/03/24 11:52:04 [ERROR] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR\?ref_\=ast_sto_dp\ duration=148.315783ms error=server returned 400
+2026/03/24 11:52:08 [OK] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR?ref_=ast_sto_dp&th=1&psc=1 duration=1.486401874s
+{
+  "name": "Name It Boy'S Jens T-Shirt Rifle Green, 134/140",
+  "description": "T-shirt for boys from the Danish brand NAME IT.",
+  "price": 762,
+  "has_discount": false,
+  "currency": "EGP",
+  "images": [
+    "https://m.media-amazon.com/images/I/414ySnRzChL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/31Q5GYjpFbL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/315yxWSqyCL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/51GpoMc+U9L._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/61bUysXjSSL._AC_SY445_SX342_QL70_ML2_.jpg"
+  ],
+  "videos": [],
+  "variants": [],
+  "images_count": 5,
+  "videos_count": 0,
+  "variants_count": 0,
+  "source_url": "https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR?ref_=ast_sto_dp\u0026th=1\u0026psc=1",
+  "platform": "generic"
+}
+2026/03/24 11:59:01 [OK] url=https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR?ref_=ast_sto_dp&th=1&psc=1 duration=1.623665935s
+{
+  "name": "Name It Boy'S Jens T-Shirt Rifle Green, 134/140",
+  "description": "T-shirt for boys from the Danish brand NAME IT.",
+  "price": 762,
+  "has_discount": false,
+  "currency": "EGP",
+  "images": [
+    "https://m.media-amazon.com/images/I/414ySnRzChL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/31Q5GYjpFbL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/315yxWSqyCL._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/51GpoMc+U9L._AC_SR38,50_.jpg",
+    "https://m.media-amazon.com/images/I/61bUysXjSSL._AC_SY445_SX342_QL70_ML2_.jpg"
+  ],
+  "videos": [],
+  "variants": [],
+  "images_count": 5,
+  "videos_count": 0,
+  "variants_count": 0,
+  "source_url": "https://www.amazon.eg/Name-BoyS-T-Shirt-Rifle-Green/dp/B0BMN7DFRR?ref_=ast_sto_dp\u0026th=1\u0026psc=1",
+  "platform": "generic"
+}
